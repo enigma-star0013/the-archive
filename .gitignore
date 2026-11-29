@@ -1,0 +1,69 @@
+# Dependencies and generated output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local databases and persistent user data
+/data/
+/**/data/
+/backup-artifacts/
+/**/backup-artifacts/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Local screenshots and visual QA
+/qa-screenshots/
+
+# Environment files and private credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.pfx
+*.p12
+*.key
+
+# Local editors
+.idea/
+.vscode/
+
+# Temporary pre-Git verification files
+package.json.pre-git
+package-lock.json.pre-git
+packages.json
+test_import.mjs
+test_import.ts
+fix-workspaces-pre-git.cjs
+
+# Unreferenced root design exports; retained locally
+/enigma-rose-emblem-preview-enlarged.svg
+/enigma-rose-emblem-preview-normal.svg
+/enigma-rose-group-a-crop.svg
+/enigma-rose-group-b-crop.svg
+# Temporary pre-Git backup verification
+scripts/backup_pre_git.mjs
+scripts/verify_pre_git_restore.mjs
+
+# Local debug and historical repair scripts
+/scripts/_fix001.py
+/scripts/backup_debug*
+/scripts/backup_test.cjs
+/scripts/check_*
+/scripts/debug_*
+/scripts/correct_schema_header.mjs
+/scripts/fix_schema_header.mjs
+/scripts/patch_schema.mjs
+/scripts/run-migration.*
+/scripts/seed_media*
+/scripts/test_loop.mjs
+/scripts/verify_busy_timeout.mjs
+/scripts/verify_migration.js

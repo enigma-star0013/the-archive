@@ -1,0 +1,33 @@
+{
+  "name": "the-archive",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A living map of everything worth knowing.",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=26.13.0"
+  },
+  "workspaces": [
+    "web"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "typecheck": "tsc --noEmit -p server/tsconfig.json && tsc --noEmit -p web/tsconfig.json",
+    "migrate": "node scripts/migrate.cjs",
+    "backup": "node scripts/backup_test.mjs",
+    "restore": "node scripts/restore.mjs",
+    "test:urdu": "node scripts/test_urdu_coverage.mjs",
+    "test:m0": "node scripts/migrate.cjs && node scripts/backup_test.mjs && node scripts/test_urdu_coverage.mjs && npx tsc --noEmit -p server/tsconfig.json"
+  },
+  "packageManager": "npm@11.20.0",
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "nanoid": "^6.0.2",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "fastify": "^5.12.8",
+    "fflate": "0.8.3",
+    "zod": "^4.6.7"
+  }
+}

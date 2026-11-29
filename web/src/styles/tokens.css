@@ -1,0 +1,94 @@
+/* THE ARCHIVE — Neo-Editorial / Dark Creative Studio design tokens (M5-D)
+   Handwritten CSS, independent system. No Tailwind/shadcn. */
+:root {
+  /* Core palette (approved, exact) */
+  --ink: #171923;
+  --archive-paper: #F1EBDD;
+  --acid-lime: #D8F36A;
+  --electric-lilac: #9B8CFF;
+  --signal-coral: #FF795E;
+  --cobalt-blue: #769EDB;
+  /* Additive (approved) */
+  --electric-blue: #4DA3FF;
+  --cobalt-glow: rgba(77,163,255,0.22);
+  --cobalt-glow-strong: rgba(77,163,255,0.34);
+
+  /* Derived surfaces (dark studio on ink) */
+  --bg: var(--ink);
+  --surface: #1E2130;
+  --surface-2: #262B3D;
+  --surface-3: #2F3550;
+  --paper: var(--archive-paper);
+  --text: #EDE8DC;
+  --text-muted: #A7ADC2;
+  --text-on-paper: #1B1E28;
+  --accent: var(--acid-lime);
+  --accent-2: var(--electric-lilac);
+  --link: var(--cobalt-blue);
+  --danger: var(--signal-coral);
+  --ok: #7ED4A6;
+  --warn: #F0C36A;
+
+  /* Borders / shadows */
+  --border: rgba(241, 235, 221, 0.12);
+  --border-strong: rgba(241, 235, 221, 0.22);
+  --border-accent: rgba(216, 243, 106, 0.45);
+  --border-electric: rgba(77,163,255,0.38);
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.25);
+  --shadow-md: 0 10px 30px rgba(0,0,0,0.28);
+  --shadow-lg: 0 20px 50px rgba(0,0,0,0.35);
+  --shadow-depth: 0 14px 34px rgba(0,0,0,0.32), 0 2px 0 rgba(241,235,221,0.04);
+  --focus-ring: 0 0 0 3px rgba(155, 140, 255, 0.35);
+
+  /* Spacing & sizing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --rail-w: 228px;
+  --context-w: 268px;
+  --reading-max: 48rem;
+  --center-max: 1180px;
+
+  /* Typography */
+  --font-ui: "Space Grotesk", "DM Sans", "Noto Sans Arabic", system-ui, sans-serif;
+  --font-editorial: "Literata", "Noto Naskh Arabic", "Noto Nastaliq Urdu", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --text-xs: 0.78rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.45rem;
+  --text-2xl: clamp(1.6rem, 2.6vw, 2.2rem);
+  --display-lg: clamp(2.2rem, 5vw, 3.4rem);
+  --display-xl: clamp(2.8rem, 7vw, 4.8rem);
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 120ms;
+  --dur: 200ms;
+  --dur-slow: 320ms;
+  --dur-reveal: 520ms;
+}
+
+/* Legacy aliases preserved for existing page/component CSS compatibility */
+:root {
+  --midnight: var(--ink);
+  --elevated: var(--surface-2);
+  --ivory: var(--text);
+  --muted: var(--text-muted);
+  --amber: var(--accent);
+  --slate: var(--link);
+  --sage: var(--ok);
+  --terracotta: var(--danger);
+  --panel: var(--surface);
+  --panel-2: var(--surface-2);
+  --max-reading: var(--reading-max);
+}
